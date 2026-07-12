@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:18-alpine
+    
+    cap_drop:
+      - ALL
+
+    security_opt:
+      - no-new-privileges:true
+
+    cap_add:
+      - CHOWN
+      - SETGID
+      - SETUID
+
+    ports:
+      - "5432:5432"
+    restart: always
+    environment:
+      POSTGRES_DB: blogdb
+      POSTGRES_PASSWORD: <REPLACE WITH YOU PASSWORD HERE>
