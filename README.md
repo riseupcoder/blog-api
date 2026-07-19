@@ -132,6 +132,7 @@ DELETE /api/v1/comments/{id}
 
 ```bash
 git clone https://github.com/riseupcoder/blog-api
+cd blog-api/
 ```
 
 ### Configure Database
@@ -149,6 +150,8 @@ jwt.secret=
 ### Run
 
 ```bash
+docker compose up -d
+
 ./mvnw spring-boot:run
 ```
 
@@ -158,6 +161,5 @@ jwt.secret=
 
 - Role based authorization
 - Refresh token support
-- Docker configuration
 - OpenAPI documentation
 - Automated testing
